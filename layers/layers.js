@@ -802,7 +802,7 @@ lyr_E03_TRABES_14.set('fieldAliases', {'ID_SISGO': 'ID_SISGO', 'SUBTRAMO': 'SUBT
 lyr_E03_DADOS_15.set('fieldAliases', {'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'ESTATUS': 'ESTATUS', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
 lyr_CT_E03_16.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
 lyr_CT_E03_ZAP_CORR_17.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_CT_E03_TRABES_18.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
+lyr_CT_E03_TRABES_18.set('fieldAliases', {'ESTATUS': 'ESTATUS', });
 lyr_CT_E03_ZAPATAS_19.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
 lyr_CT_E03_DADOS_20.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
 lyr_E02_CUBIERTAS_21.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
@@ -842,7 +842,7 @@ lyr_E03_TRABES_14.set('fieldImages', {'ID_SISGO': '', 'SUBTRAMO': '', 'PK': '', 
 lyr_E03_DADOS_15.set('fieldImages', {'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'ESTATUS': 'TextEdit', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
 lyr_CT_E03_16.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': '', 'SubClasses': '', 'Linetype': '', 'EntityHand': '', 'Text': '', });
 lyr_CT_E03_ZAP_CORR_17.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
-lyr_CT_E03_TRABES_18.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
+lyr_CT_E03_TRABES_18.set('fieldImages', {'ESTATUS': 'TextEdit', });
 lyr_CT_E03_ZAPATAS_19.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
 lyr_CT_E03_DADOS_20.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
 lyr_E02_CUBIERTAS_21.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
@@ -882,7 +882,7 @@ lyr_E03_TRABES_14.set('fieldLabels', {'ID_SISGO': 'no label', 'SUBTRAMO': 'no la
 lyr_E03_DADOS_15.set('fieldLabels', {'ID': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'PK': 'inline label - always visible', 'FECHA_EJEC': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'inline label - always visible', 'EJE_Y': 'inline label - always visible', });
 lyr_CT_E03_16.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
 lyr_CT_E03_ZAP_CORR_17.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_CT_E03_TRABES_18.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
+lyr_CT_E03_TRABES_18.set('fieldLabels', {'ESTATUS': 'inline label - always visible', });
 lyr_CT_E03_ZAPATAS_19.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
 lyr_CT_E03_DADOS_20.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
 lyr_E02_CUBIERTAS_21.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
