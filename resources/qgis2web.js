@@ -12,7 +12,7 @@ var map = new ol.Map({
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([-11222394.594908, 2336147.105524, -11222237.630025, 2336224.327575], map.getSize());
+map.getView().fit([-11222394.845531, 2336147.972204, -11222237.880640, 2336225.194261], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
