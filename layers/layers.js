@@ -515,75 +515,75 @@ var lyr_E02_DADOS_28 = new ol.layer.Vector({
     <img src="styles/legend/E02_DADOS_28_6.png" /> COLOCACIÓN DE ANCLAS<br />\
     <img src="styles/legend/E02_DADOS_28_7.png" /> PENDIENTE<br />\
     <img src="styles/legend/E02_DADOS_28_8.png" /> TERMINADA<br />' });
-var format_CT_E02_TRABES_29 = new ol.format.GeoJSON();
-var features_CT_E02_TRABES_29 = format_CT_E02_TRABES_29.readFeatures(json_CT_E02_TRABES_29, 
+var format_CT_E02_ZAP_CORR_29 = new ol.format.GeoJSON();
+var features_CT_E02_ZAP_CORR_29 = format_CT_E02_ZAP_CORR_29.readFeatures(json_CT_E02_ZAP_CORR_29, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CT_E02_TRABES_29 = new ol.source.Vector({
+var jsonSource_CT_E02_ZAP_CORR_29 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_CT_E02_TRABES_29.addFeatures(features_CT_E02_TRABES_29);
-var lyr_CT_E02_TRABES_29 = new ol.layer.Vector({
+jsonSource_CT_E02_ZAP_CORR_29.addFeatures(features_CT_E02_ZAP_CORR_29);
+var lyr_CT_E02_ZAP_CORR_29 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_CT_E02_TRABES_29, 
-                style: style_CT_E02_TRABES_29,
-                popuplayertitle: 'CT_E02_TRABES',
-                interactive: true,
-    title: 'CT_E02_TRABES<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_0.png" /> EXCAVACIÓN<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_1.png" /> MEJORAMIENTO<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_3.png" /> ARMADO DE ACERO<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_4.png" /> COLOCACIÓN DE CIMBRA<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_5.png" /> COLOCACIÓN DE CONCRETO<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_6.png" /> COLOCACIÓN DE ANCLAS<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_7.png" /> PENDIENTE<br />\
-    <img src="styles/legend/CT_E02_TRABES_29_8.png" /> TERMINADA<br />' });
-var format_CT_E02_ZAPATAS_30 = new ol.format.GeoJSON();
-var features_CT_E02_ZAPATAS_30 = format_CT_E02_ZAPATAS_30.readFeatures(json_CT_E02_ZAPATAS_30, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CT_E02_ZAPATAS_30 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_CT_E02_ZAPATAS_30.addFeatures(features_CT_E02_ZAPATAS_30);
-var lyr_CT_E02_ZAPATAS_30 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_CT_E02_ZAPATAS_30, 
-                style: style_CT_E02_ZAPATAS_30,
-                popuplayertitle: 'CT_E02_ZAPATAS',
-                interactive: true,
-    title: 'CT_E02_ZAPATAS<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_0.png" /> EXCAVACIÓN<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_1.png" /> MEJORAMIENTO<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_3.png" /> ARMADO DE ACERO<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_4.png" /> COLOCACIÓN DE CIMBRA<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_5.png" /> COLOCACIÓN DE CONCRETO<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_6.png" /> COLOCACIÓN DE ANCLAS<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_7.png" /> PENDIENTE<br />\
-    <img src="styles/legend/CT_E02_ZAPATAS_30_8.png" /> TERMINADA<br />' });
-var format_CT_E02_ZAP_CORR_31 = new ol.format.GeoJSON();
-var features_CT_E02_ZAP_CORR_31 = format_CT_E02_ZAP_CORR_31.readFeatures(json_CT_E02_ZAP_CORR_31, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CT_E02_ZAP_CORR_31 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_CT_E02_ZAP_CORR_31.addFeatures(features_CT_E02_ZAP_CORR_31);
-var lyr_CT_E02_ZAP_CORR_31 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_CT_E02_ZAP_CORR_31, 
-                style: style_CT_E02_ZAP_CORR_31,
+                source:jsonSource_CT_E02_ZAP_CORR_29, 
+                style: style_CT_E02_ZAP_CORR_29,
                 popuplayertitle: 'CT_E02_ZAP_CORR',
                 interactive: true,
     title: 'CT_E02_ZAP_CORR<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_0.png" /> EXCAVACIÓN<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_1.png" /> MEJORAMIENTO<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_3.png" /> ARMADO DE ACERO<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_4.png" /> COLOCACIÓN DE CIMBRA<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_5.png" /> COLOCACIÓN DE CONCRETO<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_6.png" /> COLOCACIÓN DE ANCLAS<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_7.png" /> PENDIENTE<br />\
-    <img src="styles/legend/CT_E02_ZAP_CORR_31_8.png" /> TERMINADA<br />' });
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_0.png" /> EXCAVACIÓN<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_1.png" /> MEJORAMIENTO<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_3.png" /> ARMADO DE ACERO<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_4.png" /> COLOCACIÓN DE CIMBRA<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_5.png" /> COLOCACIÓN DE CONCRETO<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_6.png" /> COLOCACIÓN DE ANCLAS<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_7.png" /> PENDIENTE<br />\
+    <img src="styles/legend/CT_E02_ZAP_CORR_29_8.png" /> TERMINADA<br />' });
+var format_E02_TRABES_V3_30 = new ol.format.GeoJSON();
+var features_E02_TRABES_V3_30 = format_E02_TRABES_V3_30.readFeatures(json_E02_TRABES_V3_30, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_E02_TRABES_V3_30 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_E02_TRABES_V3_30.addFeatures(features_E02_TRABES_V3_30);
+var lyr_E02_TRABES_V3_30 = new ol.layer.Vector({
+                declutter: false,
+                source:jsonSource_E02_TRABES_V3_30, 
+                style: style_E02_TRABES_V3_30,
+                popuplayertitle: 'E02_TRABES_V3',
+                interactive: true,
+    title: 'E02_TRABES_V3<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_0.png" /> EXCAVACIÓN<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_1.png" /> MEJORAMIENTO<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_3.png" /> ARMADO DE ACERO<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_4.png" /> COLOCACIÓN DE CIMBRA<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_5.png" /> COLOCACIÓN DE CONCRETO<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_6.png" /> COLOCACIÓN DE ANCLAS<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_7.png" /> PENDIENTE<br />\
+    <img src="styles/legend/E02_TRABES_V3_30_8.png" /> TERMINADA<br />' });
+var format_CT_E02_ZAPATAS_31 = new ol.format.GeoJSON();
+var features_CT_E02_ZAPATAS_31 = format_CT_E02_ZAPATAS_31.readFeatures(json_CT_E02_ZAPATAS_31, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_CT_E02_ZAPATAS_31 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_CT_E02_ZAPATAS_31.addFeatures(features_CT_E02_ZAPATAS_31);
+var lyr_CT_E02_ZAPATAS_31 = new ol.layer.Vector({
+                declutter: false,
+                source:jsonSource_CT_E02_ZAPATAS_31, 
+                style: style_CT_E02_ZAPATAS_31,
+                popuplayertitle: 'CT_E02_ZAPATAS',
+                interactive: true,
+    title: 'CT_E02_ZAPATAS<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_0.png" /> EXCAVACIÓN<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_1.png" /> MEJORAMIENTO<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_3.png" /> ARMADO DE ACERO<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_4.png" /> COLOCACIÓN DE CIMBRA<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_5.png" /> COLOCACIÓN DE CONCRETO<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_6.png" /> COLOCACIÓN DE ANCLAS<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_7.png" /> PENDIENTE<br />\
+    <img src="styles/legend/CT_E02_ZAPATAS_31_8.png" /> TERMINADA<br />' });
 var format_CT_E02_DADOS_V2_32 = new ol.format.GeoJSON();
 var features_CT_E02_DADOS_V2_32 = format_CT_E02_DADOS_V2_32.readFeatures(json_CT_E02_DADOS_V2_32, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
@@ -607,182 +607,167 @@ var lyr_CT_E02_DADOS_V2_32 = new ol.layer.Vector({
     <img src="styles/legend/CT_E02_DADOS_V2_32_6.png" /> COLOCACIÓN DE ANCLAS<br />\
     <img src="styles/legend/CT_E02_DADOS_V2_32_7.png" /> PENDIENTE<br />\
     <img src="styles/legend/CT_E02_DADOS_V2_32_8.png" /> TERMINADA<br />' });
-var format_CT_E02_EJES_33 = new ol.format.GeoJSON();
-var features_CT_E02_EJES_33 = format_CT_E02_EJES_33.readFeatures(json_CT_E02_EJES_33, 
+var format_CT_E02_33 = new ol.format.GeoJSON();
+var features_CT_E02_33 = format_CT_E02_33.readFeatures(json_CT_E02_33, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CT_E02_EJES_33 = new ol.source.Vector({
+var jsonSource_CT_E02_33 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_CT_E02_EJES_33.addFeatures(features_CT_E02_EJES_33);
-var lyr_CT_E02_EJES_33 = new ol.layer.Vector({
+jsonSource_CT_E02_33.addFeatures(features_CT_E02_33);
+var lyr_CT_E02_33 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_CT_E02_EJES_33, 
-                style: style_CT_E02_EJES_33,
-                popuplayertitle: 'CT_E02_EJES',
-                interactive: true,
-                title: '<img src="styles/legend/CT_E02_EJES_33.png" /> CT_E02_EJES'
-            });
-var format_CT_E02_34 = new ol.format.GeoJSON();
-var features_CT_E02_34 = format_CT_E02_34.readFeatures(json_CT_E02_34, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CT_E02_34 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_CT_E02_34.addFeatures(features_CT_E02_34);
-var lyr_CT_E02_34 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_CT_E02_34, 
-                style: style_CT_E02_34,
+                source:jsonSource_CT_E02_33, 
+                style: style_CT_E02_33,
                 popuplayertitle: 'CT_E02',
                 interactive: true,
-                title: '<img src="styles/legend/CT_E02_34.png" /> CT_E02'
+                title: '<img src="styles/legend/CT_E02_33.png" /> CT_E02'
             });
-var format_SONDEOS_V03_3_35 = new ol.format.GeoJSON();
-var features_SONDEOS_V03_3_35 = format_SONDEOS_V03_3_35.readFeatures(json_SONDEOS_V03_3_35, 
+var format_SONDEOS_V03_3_34 = new ol.format.GeoJSON();
+var features_SONDEOS_V03_3_34 = format_SONDEOS_V03_3_34.readFeatures(json_SONDEOS_V03_3_34, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_SONDEOS_V03_3_35 = new ol.source.Vector({
+var jsonSource_SONDEOS_V03_3_34 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_SONDEOS_V03_3_35.addFeatures(features_SONDEOS_V03_3_35);
-var lyr_SONDEOS_V03_3_35 = new ol.layer.Vector({
+jsonSource_SONDEOS_V03_3_34.addFeatures(features_SONDEOS_V03_3_34);
+var lyr_SONDEOS_V03_3_34 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_SONDEOS_V03_3_35, 
-                style: style_SONDEOS_V03_3_35,
+                source:jsonSource_SONDEOS_V03_3_34, 
+                style: style_SONDEOS_V03_3_34,
                 popuplayertitle: 'SONDEOS_V03_3',
                 interactive: true,
     title: 'SONDEOS_V03_3<br />\
-    <img src="styles/legend/SONDEOS_V03_3_35_0.png" /> TERMINADO<br />\
-    <img src="styles/legend/SONDEOS_V03_3_35_1.png" /> PENDIENTE<br />' });
-var format_FALLA_CELAYA_36 = new ol.format.GeoJSON();
-var features_FALLA_CELAYA_36 = format_FALLA_CELAYA_36.readFeatures(json_FALLA_CELAYA_36, 
+    <img src="styles/legend/SONDEOS_V03_3_34_0.png" /> TERMINADO<br />\
+    <img src="styles/legend/SONDEOS_V03_3_34_1.png" /> PENDIENTE<br />' });
+var format_FALLA_CELAYA_35 = new ol.format.GeoJSON();
+var features_FALLA_CELAYA_35 = format_FALLA_CELAYA_35.readFeatures(json_FALLA_CELAYA_35, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_FALLA_CELAYA_36 = new ol.source.Vector({
+var jsonSource_FALLA_CELAYA_35 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_FALLA_CELAYA_36.addFeatures(features_FALLA_CELAYA_36);
-var lyr_FALLA_CELAYA_36 = new ol.layer.Vector({
+jsonSource_FALLA_CELAYA_35.addFeatures(features_FALLA_CELAYA_35);
+var lyr_FALLA_CELAYA_35 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_FALLA_CELAYA_36, 
-                style: style_FALLA_CELAYA_36,
+                source:jsonSource_FALLA_CELAYA_35, 
+                style: style_FALLA_CELAYA_35,
                 popuplayertitle: 'FALLA_CELAYA',
                 interactive: true,
-                title: '<img src="styles/legend/FALLA_CELAYA_36.png" /> FALLA_CELAYA'
+                title: '<img src="styles/legend/FALLA_CELAYA_35.png" /> FALLA_CELAYA'
             });
-var format_MUNICIPIOS_PROYECTO_37 = new ol.format.GeoJSON();
-var features_MUNICIPIOS_PROYECTO_37 = format_MUNICIPIOS_PROYECTO_37.readFeatures(json_MUNICIPIOS_PROYECTO_37, 
+var format_MUNICIPIOS_PROYECTO_36 = new ol.format.GeoJSON();
+var features_MUNICIPIOS_PROYECTO_36 = format_MUNICIPIOS_PROYECTO_36.readFeatures(json_MUNICIPIOS_PROYECTO_36, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_MUNICIPIOS_PROYECTO_37 = new ol.source.Vector({
+var jsonSource_MUNICIPIOS_PROYECTO_36 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_MUNICIPIOS_PROYECTO_37.addFeatures(features_MUNICIPIOS_PROYECTO_37);
-var lyr_MUNICIPIOS_PROYECTO_37 = new ol.layer.Vector({
+jsonSource_MUNICIPIOS_PROYECTO_36.addFeatures(features_MUNICIPIOS_PROYECTO_36);
+var lyr_MUNICIPIOS_PROYECTO_36 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_MUNICIPIOS_PROYECTO_37, 
-                style: style_MUNICIPIOS_PROYECTO_37,
+                source:jsonSource_MUNICIPIOS_PROYECTO_36, 
+                style: style_MUNICIPIOS_PROYECTO_36,
                 popuplayertitle: 'MUNICIPIOS_PROYECTO',
                 interactive: true,
-                title: '<img src="styles/legend/MUNICIPIOS_PROYECTO_37.png" /> MUNICIPIOS_PROYECTO'
+                title: '<img src="styles/legend/MUNICIPIOS_PROYECTO_36.png" /> MUNICIPIOS_PROYECTO'
             });
-var format_ENTIDADES_QRO_GTO_38 = new ol.format.GeoJSON();
-var features_ENTIDADES_QRO_GTO_38 = format_ENTIDADES_QRO_GTO_38.readFeatures(json_ENTIDADES_QRO_GTO_38, 
+var format_ENTIDADES_QRO_GTO_37 = new ol.format.GeoJSON();
+var features_ENTIDADES_QRO_GTO_37 = format_ENTIDADES_QRO_GTO_37.readFeatures(json_ENTIDADES_QRO_GTO_37, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_ENTIDADES_QRO_GTO_38 = new ol.source.Vector({
+var jsonSource_ENTIDADES_QRO_GTO_37 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ENTIDADES_QRO_GTO_38.addFeatures(features_ENTIDADES_QRO_GTO_38);
-var lyr_ENTIDADES_QRO_GTO_38 = new ol.layer.Vector({
+jsonSource_ENTIDADES_QRO_GTO_37.addFeatures(features_ENTIDADES_QRO_GTO_37);
+var lyr_ENTIDADES_QRO_GTO_37 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ENTIDADES_QRO_GTO_38, 
-                style: style_ENTIDADES_QRO_GTO_38,
+                source:jsonSource_ENTIDADES_QRO_GTO_37, 
+                style: style_ENTIDADES_QRO_GTO_37,
                 popuplayertitle: 'ENTIDADES_QRO_GTO',
                 interactive: true,
-                title: '<img src="styles/legend/ENTIDADES_QRO_GTO_38.png" /> ENTIDADES_QRO_GTO'
+                title: '<img src="styles/legend/ENTIDADES_QRO_GTO_37.png" /> ENTIDADES_QRO_GTO'
             });
-var format_EJE_V1_39 = new ol.format.GeoJSON();
-var features_EJE_V1_39 = format_EJE_V1_39.readFeatures(json_EJE_V1_39, 
+var format_EJE_V1_38 = new ol.format.GeoJSON();
+var features_EJE_V1_38 = format_EJE_V1_38.readFeatures(json_EJE_V1_38, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_EJE_V1_39 = new ol.source.Vector({
+var jsonSource_EJE_V1_38 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_EJE_V1_39.addFeatures(features_EJE_V1_39);
-var lyr_EJE_V1_39 = new ol.layer.Vector({
+jsonSource_EJE_V1_38.addFeatures(features_EJE_V1_38);
+var lyr_EJE_V1_38 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_EJE_V1_39, 
-                style: style_EJE_V1_39,
+                source:jsonSource_EJE_V1_38, 
+                style: style_EJE_V1_38,
                 popuplayertitle: 'EJE_V1',
                 interactive: true,
-                title: '<img src="styles/legend/EJE_V1_39.png" /> EJE_V1'
+                title: '<img src="styles/legend/EJE_V1_38.png" /> EJE_V1'
             });
-var format_CADENAMIENTOS_40 = new ol.format.GeoJSON();
-var features_CADENAMIENTOS_40 = format_CADENAMIENTOS_40.readFeatures(json_CADENAMIENTOS_40, 
+var format_CADENAMIENTOS_39 = new ol.format.GeoJSON();
+var features_CADENAMIENTOS_39 = format_CADENAMIENTOS_39.readFeatures(json_CADENAMIENTOS_39, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_CADENAMIENTOS_40 = new ol.source.Vector({
+var jsonSource_CADENAMIENTOS_39 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_CADENAMIENTOS_40.addFeatures(features_CADENAMIENTOS_40);
-var lyr_CADENAMIENTOS_40 = new ol.layer.Vector({
+jsonSource_CADENAMIENTOS_39.addFeatures(features_CADENAMIENTOS_39);
+var lyr_CADENAMIENTOS_39 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_CADENAMIENTOS_40, 
-                style: style_CADENAMIENTOS_40,
+                source:jsonSource_CADENAMIENTOS_39, 
+                style: style_CADENAMIENTOS_39,
                 popuplayertitle: 'CADENAMIENTOS',
                 interactive: true,
-                title: '<img src="styles/legend/CADENAMIENTOS_40.png" /> CADENAMIENTOS'
+                title: '<img src="styles/legend/CADENAMIENTOS_39.png" /> CADENAMIENTOS'
             });
-var format_ESTACIONES_V1_41 = new ol.format.GeoJSON();
-var features_ESTACIONES_V1_41 = format_ESTACIONES_V1_41.readFeatures(json_ESTACIONES_V1_41, 
+var format_ESTACIONES_V1_40 = new ol.format.GeoJSON();
+var features_ESTACIONES_V1_40 = format_ESTACIONES_V1_40.readFeatures(json_ESTACIONES_V1_40, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_ESTACIONES_V1_41 = new ol.source.Vector({
+var jsonSource_ESTACIONES_V1_40 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ESTACIONES_V1_41.addFeatures(features_ESTACIONES_V1_41);
-var lyr_ESTACIONES_V1_41 = new ol.layer.Vector({
+jsonSource_ESTACIONES_V1_40.addFeatures(features_ESTACIONES_V1_40);
+var lyr_ESTACIONES_V1_40 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ESTACIONES_V1_41, 
-                style: style_ESTACIONES_V1_41,
+                source:jsonSource_ESTACIONES_V1_40, 
+                style: style_ESTACIONES_V1_40,
                 popuplayertitle: 'ESTACIONES_V1',
                 interactive: true,
-                title: '<img src="styles/legend/ESTACIONES_V1_41.png" /> ESTACIONES_V1'
+                title: '<img src="styles/legend/ESTACIONES_V1_40.png" /> ESTACIONES_V1'
             });
-var format_PK_V2_42 = new ol.format.GeoJSON();
-var features_PK_V2_42 = format_PK_V2_42.readFeatures(json_PK_V2_42, 
+var format_PK_V2_41 = new ol.format.GeoJSON();
+var features_PK_V2_41 = format_PK_V2_41.readFeatures(json_PK_V2_41, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_PK_V2_42 = new ol.source.Vector({
+var jsonSource_PK_V2_41 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_PK_V2_42.addFeatures(features_PK_V2_42);
-var lyr_PK_V2_42 = new ol.layer.Vector({
+jsonSource_PK_V2_41.addFeatures(features_PK_V2_41);
+var lyr_PK_V2_41 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_PK_V2_42, 
-                style: style_PK_V2_42,
+                source:jsonSource_PK_V2_41, 
+                style: style_PK_V2_41,
                 popuplayertitle: 'PK_V2',
                 interactive: true,
-                title: '<img src="styles/legend/PK_V2_42.png" /> PK_V2'
+                title: '<img src="styles/legend/PK_V2_41.png" /> PK_V2'
             });
-var format_LIMITES_TRAMOS_43 = new ol.format.GeoJSON();
-var features_LIMITES_TRAMOS_43 = format_LIMITES_TRAMOS_43.readFeatures(json_LIMITES_TRAMOS_43, 
+var format_LIMITES_TRAMOS_42 = new ol.format.GeoJSON();
+var features_LIMITES_TRAMOS_42 = format_LIMITES_TRAMOS_42.readFeatures(json_LIMITES_TRAMOS_42, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_LIMITES_TRAMOS_43 = new ol.source.Vector({
+var jsonSource_LIMITES_TRAMOS_42 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LIMITES_TRAMOS_43.addFeatures(features_LIMITES_TRAMOS_43);
-var lyr_LIMITES_TRAMOS_43 = new ol.layer.Vector({
+jsonSource_LIMITES_TRAMOS_42.addFeatures(features_LIMITES_TRAMOS_42);
+var lyr_LIMITES_TRAMOS_42 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LIMITES_TRAMOS_43, 
-                style: style_LIMITES_TRAMOS_43,
+                source:jsonSource_LIMITES_TRAMOS_42, 
+                style: style_LIMITES_TRAMOS_42,
                 popuplayertitle: 'LIMITES_TRAMOS',
                 interactive: true,
-                title: '<img src="styles/legend/LIMITES_TRAMOS_43.png" /> LIMITES_TRAMOS'
+                title: '<img src="styles/legend/LIMITES_TRAMOS_42.png" /> LIMITES_TRAMOS'
             });
 var group_GENERAL = new ol.layer.Group({
-                                layers: [lyr_MUNICIPIOS_PROYECTO_37,lyr_ENTIDADES_QRO_GTO_38,lyr_EJE_V1_39,lyr_CADENAMIENTOS_40,lyr_ESTACIONES_V1_41,lyr_PK_V2_42,lyr_LIMITES_TRAMOS_43,],
+                                layers: [lyr_MUNICIPIOS_PROYECTO_36,lyr_ENTIDADES_QRO_GTO_37,lyr_EJE_V1_38,lyr_CADENAMIENTOS_39,lyr_ESTACIONES_V1_40,lyr_PK_V2_41,lyr_LIMITES_TRAMOS_42,],
                                 fold: 'close',
                                 title: 'GENERAL'});
 var group_GEOTECNIA = new ol.layer.Group({
-                                layers: [lyr_SONDEOS_V03_3_35,lyr_FALLA_CELAYA_36,],
+                                layers: [lyr_SONDEOS_V03_3_34,lyr_FALLA_CELAYA_35,],
                                 fold: 'close',
                                 title: 'GEOTECNIA'});
 var group_E02_APASEO = new ol.layer.Group({
-                                layers: [lyr_E02_CUBIERTAS_20,lyr_E02_VIAS_V1_21,lyr_RIELES_22,lyr_E02_ARQ_01_P_23,lyr_E02_EJES_S06_24,lyr_E02_ID_EJES_S06_25,lyr_E02_ZAPATAS_26,lyr_E02_TRABES_27,lyr_E02_DADOS_28,lyr_CT_E02_TRABES_29,lyr_CT_E02_ZAPATAS_30,lyr_CT_E02_ZAP_CORR_31,lyr_CT_E02_DADOS_V2_32,lyr_CT_E02_EJES_33,lyr_CT_E02_34,],
+                                layers: [lyr_E02_CUBIERTAS_20,lyr_E02_VIAS_V1_21,lyr_RIELES_22,lyr_E02_ARQ_01_P_23,lyr_E02_EJES_S06_24,lyr_E02_ID_EJES_S06_25,lyr_E02_ZAPATAS_26,lyr_E02_TRABES_27,lyr_E02_DADOS_28,lyr_CT_E02_ZAP_CORR_29,lyr_E02_TRABES_V3_30,lyr_CT_E02_ZAPATAS_31,lyr_CT_E02_DADOS_V2_32,lyr_CT_E02_33,],
                                 fold: 'close',
                                 title: 'E02_APASEO'});
 var group_E03_CELAYA = new ol.layer.Group({
@@ -814,7 +799,7 @@ var group_BASEMAP = new ol.layer.Group({
                                 fold: 'close',
                                 title: 'BASEMAP'});
 
-lyr_GoogleSatellite_0.setVisible(true);lyr_ORTOFOTO_APASEO_1.setVisible(true);lyr_CASETAS_V01_2.setVisible(true);lyr_MIA_IRAPUATO_3.setVisible(true);lyr_DDV_002_4.setVisible(false);lyr_PRED_03_5.setVisible(false);lyr_LIMITES_DDV_V1_6.setVisible(true);lyr_E05_VIAS_7.setVisible(true);lyr_E05_ARQUITECTURA_8.setVisible(true);lyr_E05_ESTACION_9.setVisible(true);lyr_E03_EJES_L_10.setVisible(true);lyr_E03_EJES_11.setVisible(true);lyr_E03_ZAPATAS_12.setVisible(true);lyr_E03_TRABES_13.setVisible(true);lyr_E03_DADOS_14.setVisible(true);lyr_CT_E03_15.setVisible(true);lyr_CT_E03_ZAP_CORR_16.setVisible(true);lyr_CT_E03_TRABES_17.setVisible(true);lyr_CT_E03_ZAPATAS_18.setVisible(true);lyr_CT_E03_DADOS_19.setVisible(true);lyr_E02_CUBIERTAS_20.setVisible(true);lyr_E02_VIAS_V1_21.setVisible(true);lyr_RIELES_22.setVisible(true);lyr_E02_ARQ_01_P_23.setVisible(true);lyr_E02_EJES_S06_24.setVisible(true);lyr_E02_ID_EJES_S06_25.setVisible(true);lyr_E02_ZAPATAS_26.setVisible(true);lyr_E02_TRABES_27.setVisible(true);lyr_E02_DADOS_28.setVisible(true);lyr_CT_E02_TRABES_29.setVisible(true);lyr_CT_E02_ZAPATAS_30.setVisible(true);lyr_CT_E02_ZAP_CORR_31.setVisible(true);lyr_CT_E02_DADOS_V2_32.setVisible(true);lyr_CT_E02_EJES_33.setVisible(true);lyr_CT_E02_34.setVisible(true);lyr_SONDEOS_V03_3_35.setVisible(true);lyr_FALLA_CELAYA_36.setVisible(true);lyr_MUNICIPIOS_PROYECTO_37.setVisible(true);lyr_ENTIDADES_QRO_GTO_38.setVisible(true);lyr_EJE_V1_39.setVisible(true);lyr_CADENAMIENTOS_40.setVisible(true);lyr_ESTACIONES_V1_41.setVisible(true);lyr_PK_V2_42.setVisible(true);lyr_LIMITES_TRAMOS_43.setVisible(true);
+lyr_GoogleSatellite_0.setVisible(true);lyr_ORTOFOTO_APASEO_1.setVisible(true);lyr_CASETAS_V01_2.setVisible(true);lyr_MIA_IRAPUATO_3.setVisible(true);lyr_DDV_002_4.setVisible(false);lyr_PRED_03_5.setVisible(false);lyr_LIMITES_DDV_V1_6.setVisible(true);lyr_E05_VIAS_7.setVisible(true);lyr_E05_ARQUITECTURA_8.setVisible(true);lyr_E05_ESTACION_9.setVisible(true);lyr_E03_EJES_L_10.setVisible(true);lyr_E03_EJES_11.setVisible(true);lyr_E03_ZAPATAS_12.setVisible(true);lyr_E03_TRABES_13.setVisible(true);lyr_E03_DADOS_14.setVisible(true);lyr_CT_E03_15.setVisible(true);lyr_CT_E03_ZAP_CORR_16.setVisible(true);lyr_CT_E03_TRABES_17.setVisible(true);lyr_CT_E03_ZAPATAS_18.setVisible(true);lyr_CT_E03_DADOS_19.setVisible(true);lyr_E02_CUBIERTAS_20.setVisible(true);lyr_E02_VIAS_V1_21.setVisible(true);lyr_RIELES_22.setVisible(true);lyr_E02_ARQ_01_P_23.setVisible(true);lyr_E02_EJES_S06_24.setVisible(true);lyr_E02_ID_EJES_S06_25.setVisible(true);lyr_E02_ZAPATAS_26.setVisible(true);lyr_E02_TRABES_27.setVisible(true);lyr_E02_DADOS_28.setVisible(true);lyr_CT_E02_ZAP_CORR_29.setVisible(true);lyr_E02_TRABES_V3_30.setVisible(true);lyr_CT_E02_ZAPATAS_31.setVisible(true);lyr_CT_E02_DADOS_V2_32.setVisible(true);lyr_CT_E02_33.setVisible(true);lyr_SONDEOS_V03_3_34.setVisible(true);lyr_FALLA_CELAYA_35.setVisible(true);lyr_MUNICIPIOS_PROYECTO_36.setVisible(true);lyr_ENTIDADES_QRO_GTO_37.setVisible(true);lyr_EJE_V1_38.setVisible(true);lyr_CADENAMIENTOS_39.setVisible(true);lyr_ESTACIONES_V1_40.setVisible(true);lyr_PK_V2_41.setVisible(true);lyr_LIMITES_TRAMOS_42.setVisible(true);
 var layersList = [group_BASEMAP,group_ORTOFOTOS,group_OBRA_ELECTROMECANICA,group_AMBIENTAL,group_AFECTACIONES,group_E05_SALAMANCA,group_E03_CELAYA,group_E02_APASEO,group_GEOTECNIA,group_GENERAL];
 lyr_CASETAS_V01_2.set('fieldAliases', {'Name': 'Name', });
 lyr_MIA_IRAPUATO_3.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
@@ -843,21 +828,20 @@ lyr_E02_ID_EJES_S06_25.set('fieldAliases', {'EJE': 'EJE', });
 lyr_E02_ZAPATAS_26.set('fieldAliases', {'ESTATUS': 'ESTATUS', 'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
 lyr_E02_TRABES_27.set('fieldAliases', {'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'ESTATUS': 'ESTATUS', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
 lyr_E02_DADOS_28.set('fieldAliases', {'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'ESTATUS': 'ESTATUS', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
-lyr_CT_E02_TRABES_29.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
-lyr_CT_E02_ZAPATAS_30.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
-lyr_CT_E02_ZAP_CORR_31.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
+lyr_CT_E02_ZAP_CORR_29.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
+lyr_E02_TRABES_V3_30.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
+lyr_CT_E02_ZAPATAS_31.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
 lyr_CT_E02_DADOS_V2_32.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
-lyr_CT_E02_EJES_33.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_CT_E02_34.set('fieldAliases', {'Layer': 'Layer', });
-lyr_SONDEOS_V03_3_35.set('fieldAliases', {'UNIDAD PCA': 'UNIDAD PCA', 'TIPO DE SO': 'TIPO DE SO', 'EMPRESA': 'EMPRESA', 'ESTATUS': 'ESTATUS', 'OBSERVACIO': 'OBSERVACIO', 'CODI_LOCAL': 'CODI_LOCAL', 'COORD_X': 'COORD_X', 'COORD_Y': 'COORD_Y', 'UBICACIÓN': 'UBICACIÓN', 'FECHA_INI': 'FECHA_INI', 'FECHA_FIN': 'FECHA_FIN', 'PROFUND': 'PROFUND', 'PK': 'PK', 'ID_SISGO': 'ID_SISGO', 'LINK_EXTER': 'LINK_EXTER', 'LINK_INTER': 'LINK_INTER', 'layer': 'layer', 'path': 'path', });
-lyr_FALLA_CELAYA_36.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_MUNICIPIOS_PROYECTO_37.set('fieldAliases', {'CVEGEO': 'CVEGEO', 'CVE_ENT': 'CVE_ENT', 'CVE_MUN': 'CVE_MUN', 'NOMGEO': 'NOMGEO', });
-lyr_ENTIDADES_QRO_GTO_38.set('fieldAliases', {'CVEGEO': 'CVEGEO', 'CVE_ENT': 'CVE_ENT', 'NOMGEO': 'NOMGEO', });
-lyr_EJE_V1_39.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_CADENAMIENTOS_40.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_ESTACIONES_V1_41.set('fieldAliases', {'ESTACION': 'ESTACION', 'PK': 'PK', 'LOCALIDAD': 'LOCALIDAD', 'MUNICIPIO': 'MUNICIPIO', 'ESTADO': 'ESTADO', 'COORD_X': 'COORD_X', 'COORD_Y': 'COORD_Y', });
-lyr_PK_V2_42.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', 'ANGULO_01': 'ANGULO_01', });
-lyr_LIMITES_TRAMOS_43.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
+lyr_CT_E02_33.set('fieldAliases', {'Layer': 'Layer', });
+lyr_SONDEOS_V03_3_34.set('fieldAliases', {'UNIDAD PCA': 'UNIDAD PCA', 'TIPO DE SO': 'TIPO DE SO', 'EMPRESA': 'EMPRESA', 'ESTATUS': 'ESTATUS', 'OBSERVACIO': 'OBSERVACIO', 'CODI_LOCAL': 'CODI_LOCAL', 'COORD_X': 'COORD_X', 'COORD_Y': 'COORD_Y', 'UBICACIÓN': 'UBICACIÓN', 'FECHA_INI': 'FECHA_INI', 'FECHA_FIN': 'FECHA_FIN', 'PROFUND': 'PROFUND', 'PK': 'PK', 'ID_SISGO': 'ID_SISGO', 'LINK_EXTER': 'LINK_EXTER', 'LINK_INTER': 'LINK_INTER', 'layer': 'layer', 'path': 'path', });
+lyr_FALLA_CELAYA_35.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
+lyr_MUNICIPIOS_PROYECTO_36.set('fieldAliases', {'CVEGEO': 'CVEGEO', 'CVE_ENT': 'CVE_ENT', 'CVE_MUN': 'CVE_MUN', 'NOMGEO': 'NOMGEO', });
+lyr_ENTIDADES_QRO_GTO_37.set('fieldAliases', {'CVEGEO': 'CVEGEO', 'CVE_ENT': 'CVE_ENT', 'NOMGEO': 'NOMGEO', });
+lyr_EJE_V1_38.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
+lyr_CADENAMIENTOS_39.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
+lyr_ESTACIONES_V1_40.set('fieldAliases', {'ESTACION': 'ESTACION', 'PK': 'PK', 'LOCALIDAD': 'LOCALIDAD', 'MUNICIPIO': 'MUNICIPIO', 'ESTADO': 'ESTADO', 'COORD_X': 'COORD_X', 'COORD_Y': 'COORD_Y', });
+lyr_PK_V2_41.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', 'ANGULO_01': 'ANGULO_01', });
+lyr_LIMITES_TRAMOS_42.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
 lyr_CASETAS_V01_2.set('fieldImages', {'Name': 'TextEdit', });
 lyr_MIA_IRAPUATO_3.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
 lyr_DDV_002_4.set('fieldImages', {'PROPIETARI': 'TextEdit', 'ESTATUS': 'TextEdit', 'ID_SISGO': 'TextEdit', 'ESTACIÓN': 'TextEdit', 'PLANO_DWG': 'TextEdit', 'PLANO_PDF': 'TextEdit', 'CODIGO': 'TextEdit', 'PK_INICIO': 'TextEdit', 'PK_FIN': 'TextEdit', 'SUP_M2': 'TextEdit', 'SUBTRAMO': 'TextEdit', 'AREA': '', });
@@ -885,21 +869,20 @@ lyr_E02_ID_EJES_S06_25.set('fieldImages', {'EJE': 'TextEdit', });
 lyr_E02_ZAPATAS_26.set('fieldImages', {'ESTATUS': 'TextEdit', 'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
 lyr_E02_TRABES_27.set('fieldImages', {'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'ESTATUS': 'TextEdit', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
 lyr_E02_DADOS_28.set('fieldImages', {'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'ESTATUS': 'TextEdit', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
-lyr_CT_E02_TRABES_29.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
-lyr_CT_E02_ZAPATAS_30.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
-lyr_CT_E02_ZAP_CORR_31.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
+lyr_CT_E02_ZAP_CORR_29.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
+lyr_E02_TRABES_V3_30.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
+lyr_CT_E02_ZAPATAS_31.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
 lyr_CT_E02_DADOS_V2_32.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
-lyr_CT_E02_EJES_33.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
-lyr_CT_E02_34.set('fieldImages', {'Layer': 'TextEdit', });
-lyr_SONDEOS_V03_3_35.set('fieldImages', {'UNIDAD PCA': 'CheckBox', 'TIPO DE SO': 'TextEdit', 'EMPRESA': 'TextEdit', 'ESTATUS': 'TextEdit', 'OBSERVACIO': 'TextEdit', 'CODI_LOCAL': 'TextEdit', 'COORD_X': 'TextEdit', 'COORD_Y': 'TextEdit', 'UBICACIÓN': 'TextEdit', 'FECHA_INI': 'TextEdit', 'FECHA_FIN': 'TextEdit', 'PROFUND': 'TextEdit', 'PK': 'TextEdit', 'ID_SISGO': 'TextEdit', 'LINK_EXTER': 'TextEdit', 'LINK_INTER': 'TextEdit', 'layer': 'TextEdit', 'path': 'TextEdit', });
-lyr_FALLA_CELAYA_36.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
-lyr_MUNICIPIOS_PROYECTO_37.set('fieldImages', {'CVEGEO': 'TextEdit', 'CVE_ENT': 'TextEdit', 'CVE_MUN': 'TextEdit', 'NOMGEO': 'TextEdit', });
-lyr_ENTIDADES_QRO_GTO_38.set('fieldImages', {'CVEGEO': 'TextEdit', 'CVE_ENT': 'TextEdit', 'NOMGEO': 'TextEdit', });
-lyr_EJE_V1_39.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
-lyr_CADENAMIENTOS_40.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
-lyr_ESTACIONES_V1_41.set('fieldImages', {'ESTACION': 'TextEdit', 'PK': 'TextEdit', 'LOCALIDAD': 'TextEdit', 'MUNICIPIO': 'TextEdit', 'ESTADO': 'TextEdit', 'COORD_X': 'TextEdit', 'COORD_Y': 'TextEdit', });
-lyr_PK_V2_42.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', 'ANGULO_01': 'TextEdit', });
-lyr_LIMITES_TRAMOS_43.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
+lyr_CT_E02_33.set('fieldImages', {'Layer': 'TextEdit', });
+lyr_SONDEOS_V03_3_34.set('fieldImages', {'UNIDAD PCA': 'CheckBox', 'TIPO DE SO': 'TextEdit', 'EMPRESA': 'TextEdit', 'ESTATUS': 'TextEdit', 'OBSERVACIO': 'TextEdit', 'CODI_LOCAL': 'TextEdit', 'COORD_X': 'TextEdit', 'COORD_Y': 'TextEdit', 'UBICACIÓN': 'TextEdit', 'FECHA_INI': 'TextEdit', 'FECHA_FIN': 'TextEdit', 'PROFUND': 'TextEdit', 'PK': 'TextEdit', 'ID_SISGO': 'TextEdit', 'LINK_EXTER': 'TextEdit', 'LINK_INTER': 'TextEdit', 'layer': 'TextEdit', 'path': 'TextEdit', });
+lyr_FALLA_CELAYA_35.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
+lyr_MUNICIPIOS_PROYECTO_36.set('fieldImages', {'CVEGEO': 'TextEdit', 'CVE_ENT': 'TextEdit', 'CVE_MUN': 'TextEdit', 'NOMGEO': 'TextEdit', });
+lyr_ENTIDADES_QRO_GTO_37.set('fieldImages', {'CVEGEO': 'TextEdit', 'CVE_ENT': 'TextEdit', 'NOMGEO': 'TextEdit', });
+lyr_EJE_V1_38.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
+lyr_CADENAMIENTOS_39.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
+lyr_ESTACIONES_V1_40.set('fieldImages', {'ESTACION': 'TextEdit', 'PK': 'TextEdit', 'LOCALIDAD': 'TextEdit', 'MUNICIPIO': 'TextEdit', 'ESTADO': 'TextEdit', 'COORD_X': 'TextEdit', 'COORD_Y': 'TextEdit', });
+lyr_PK_V2_41.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', 'ANGULO_01': 'TextEdit', });
+lyr_LIMITES_TRAMOS_42.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
 lyr_CASETAS_V01_2.set('fieldLabels', {'Name': 'no label', });
 lyr_MIA_IRAPUATO_3.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
 lyr_DDV_002_4.set('fieldLabels', {'PROPIETARI': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'ID_SISGO': 'inline label - always visible', 'ESTACIÓN': 'inline label - always visible', 'PLANO_DWG': 'inline label - always visible', 'PLANO_PDF': 'inline label - always visible', 'CODIGO': 'inline label - always visible', 'PK_INICIO': 'inline label - always visible', 'PK_FIN': 'inline label - always visible', 'SUP_M2': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'AREA': 'no label', });
@@ -927,21 +910,20 @@ lyr_E02_ID_EJES_S06_25.set('fieldLabels', {'EJE': 'no label', });
 lyr_E02_ZAPATAS_26.set('fieldLabels', {'ESTATUS': 'inline label - always visible', 'ID': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'PK': 'inline label - always visible', 'FECHA_EJEC': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'inline label - always visible', 'EJE_Y': 'inline label - always visible', });
 lyr_E02_TRABES_27.set('fieldLabels', {'ID': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'PK': 'inline label - always visible', 'FECHA_EJEC': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'inline label - always visible', 'EJE_Y': 'inline label - always visible', });
 lyr_E02_DADOS_28.set('fieldLabels', {'ID': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'PK': 'inline label - always visible', 'FECHA_EJEC': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'inline label - always visible', 'EJE_Y': 'inline label - always visible', });
-lyr_CT_E02_TRABES_29.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
-lyr_CT_E02_ZAPATAS_30.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
-lyr_CT_E02_ZAP_CORR_31.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
+lyr_CT_E02_ZAP_CORR_29.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
+lyr_E02_TRABES_V3_30.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
+lyr_CT_E02_ZAPATAS_31.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
 lyr_CT_E02_DADOS_V2_32.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
-lyr_CT_E02_EJES_33.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_CT_E02_34.set('fieldLabels', {'Layer': 'no label', });
-lyr_SONDEOS_V03_3_35.set('fieldLabels', {'UNIDAD PCA': 'no label', 'TIPO DE SO': 'inline label - always visible', 'EMPRESA': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERVACIO': 'no label', 'CODI_LOCAL': 'inline label - always visible', 'COORD_X': 'inline label - always visible', 'COORD_Y': 'inline label - always visible', 'UBICACIÓN': 'inline label - always visible', 'FECHA_INI': 'no label', 'FECHA_FIN': 'no label', 'PROFUND': 'inline label - always visible', 'PK': 'inline label - always visible', 'ID_SISGO': 'no label', 'LINK_EXTER': 'inline label - always visible', 'LINK_INTER': 'inline label - always visible', 'layer': 'no label', 'path': 'no label', });
-lyr_FALLA_CELAYA_36.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_MUNICIPIOS_PROYECTO_37.set('fieldLabels', {'CVEGEO': 'no label', 'CVE_ENT': 'no label', 'CVE_MUN': 'no label', 'NOMGEO': 'no label', });
-lyr_ENTIDADES_QRO_GTO_38.set('fieldLabels', {'CVEGEO': 'no label', 'CVE_ENT': 'no label', 'NOMGEO': 'no label', });
-lyr_EJE_V1_39.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_CADENAMIENTOS_40.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_ESTACIONES_V1_41.set('fieldLabels', {'ESTACION': 'inline label - always visible', 'PK': 'no label', 'LOCALIDAD': 'no label', 'MUNICIPIO': 'no label', 'ESTADO': 'no label', 'COORD_X': 'no label', 'COORD_Y': 'no label', });
-lyr_PK_V2_42.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'header label - visible with data', 'ANGULO_01': 'no label', });
-lyr_LIMITES_TRAMOS_43.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_LIMITES_TRAMOS_43.on('precompose', function(evt) {
+lyr_CT_E02_33.set('fieldLabels', {'Layer': 'no label', });
+lyr_SONDEOS_V03_3_34.set('fieldLabels', {'UNIDAD PCA': 'no label', 'TIPO DE SO': 'inline label - always visible', 'EMPRESA': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERVACIO': 'no label', 'CODI_LOCAL': 'inline label - always visible', 'COORD_X': 'inline label - always visible', 'COORD_Y': 'inline label - always visible', 'UBICACIÓN': 'inline label - always visible', 'FECHA_INI': 'no label', 'FECHA_FIN': 'no label', 'PROFUND': 'inline label - always visible', 'PK': 'inline label - always visible', 'ID_SISGO': 'no label', 'LINK_EXTER': 'inline label - always visible', 'LINK_INTER': 'inline label - always visible', 'layer': 'no label', 'path': 'no label', });
+lyr_FALLA_CELAYA_35.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
+lyr_MUNICIPIOS_PROYECTO_36.set('fieldLabels', {'CVEGEO': 'no label', 'CVE_ENT': 'no label', 'CVE_MUN': 'no label', 'NOMGEO': 'no label', });
+lyr_ENTIDADES_QRO_GTO_37.set('fieldLabels', {'CVEGEO': 'no label', 'CVE_ENT': 'no label', 'NOMGEO': 'no label', });
+lyr_EJE_V1_38.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
+lyr_CADENAMIENTOS_39.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
+lyr_ESTACIONES_V1_40.set('fieldLabels', {'ESTACION': 'inline label - always visible', 'PK': 'no label', 'LOCALIDAD': 'no label', 'MUNICIPIO': 'no label', 'ESTADO': 'no label', 'COORD_X': 'no label', 'COORD_Y': 'no label', });
+lyr_PK_V2_41.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'header label - visible with data', 'ANGULO_01': 'no label', });
+lyr_LIMITES_TRAMOS_42.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
+lyr_LIMITES_TRAMOS_42.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
