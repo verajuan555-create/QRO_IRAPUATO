@@ -281,8 +281,16 @@ var lyr_CT_E03_ZAP_CORR_16 = new ol.layer.Vector({
                 style: style_CT_E03_ZAP_CORR_16,
                 popuplayertitle: 'CT_E03_ZAP_CORR',
                 interactive: true,
-                title: '<img src="styles/legend/CT_E03_ZAP_CORR_16.png" /> CT_E03_ZAP_CORR'
-            });
+    title: 'CT_E03_ZAP_CORR<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_0.png" /> EXCAVACIÓN<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_1.png" /> MEJORAMIENTO<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_2.png" /> COLOCACIÓN DE PLANTILLA<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_3.png" /> ARMADO DE ACERO<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_4.png" /> COLOCACIÓN DE CIMBRA<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_5.png" /> COLOCACIÓN DE CONCRETO<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_6.png" /> COLOCACIÓN DE ANCLAS<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_7.png" /> PENDIENTE<br />\
+    <img src="styles/legend/CT_E03_ZAP_CORR_16_8.png" /> TERMINADA<br />' });
 var format_CT_E03_TRABES_17 = new ol.format.GeoJSON();
 var features_CT_E03_TRABES_17 = format_CT_E03_TRABES_17.readFeatures(json_CT_E03_TRABES_17, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
@@ -815,7 +823,7 @@ lyr_E03_ZAPATAS_12.set('fieldAliases', {'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK'
 lyr_E03_TRABES_13.set('fieldAliases', {'ID_SISGO': 'ID_SISGO', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'ESTATUS': 'ESTATUS', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
 lyr_E03_DADOS_14.set('fieldAliases', {'ID': 'ID', 'SUBTRAMO': 'SUBTRAMO', 'PK': 'PK', 'FECHA_EJEC': 'FECHA_EJEC', 'ESTATUS': 'ESTATUS', 'OBSERV': 'OBSERV', 'EJE_X': 'EJE_X', 'EJE_Y': 'EJE_Y', });
 lyr_CT_E03_15.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
-lyr_CT_E03_ZAP_CORR_16.set('fieldAliases', {'Layer': 'Layer', 'PaperSpace': 'PaperSpace', 'SubClasses': 'SubClasses', 'Linetype': 'Linetype', 'EntityHand': 'EntityHand', 'Text': 'Text', });
+lyr_CT_E03_ZAP_CORR_16.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
 lyr_CT_E03_TRABES_17.set('fieldAliases', {'ESTATUS': 'ESTATUS', });
 lyr_CT_E03_ZAPATAS_18.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
 lyr_CT_E03_DADOS_19.set('fieldAliases', {'Layer': 'Layer', 'ESTATUS': 'ESTATUS', });
@@ -856,7 +864,7 @@ lyr_E03_ZAPATAS_12.set('fieldImages', {'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECH
 lyr_E03_TRABES_13.set('fieldImages', {'ID_SISGO': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'ESTATUS': 'TextEdit', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
 lyr_E03_DADOS_14.set('fieldImages', {'ID': '', 'SUBTRAMO': '', 'PK': '', 'FECHA_EJEC': '', 'ESTATUS': 'TextEdit', 'OBSERV': '', 'EJE_X': '', 'EJE_Y': '', });
 lyr_CT_E03_15.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': '', 'SubClasses': '', 'Linetype': '', 'EntityHand': '', 'Text': '', });
-lyr_CT_E03_ZAP_CORR_16.set('fieldImages', {'Layer': 'TextEdit', 'PaperSpace': 'CheckBox', 'SubClasses': 'TextEdit', 'Linetype': 'TextEdit', 'EntityHand': 'TextEdit', 'Text': 'TextEdit', });
+lyr_CT_E03_ZAP_CORR_16.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
 lyr_CT_E03_TRABES_17.set('fieldImages', {'ESTATUS': 'TextEdit', });
 lyr_CT_E03_ZAPATAS_18.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
 lyr_CT_E03_DADOS_19.set('fieldImages', {'Layer': 'TextEdit', 'ESTATUS': 'TextEdit', });
@@ -897,7 +905,7 @@ lyr_E03_ZAPATAS_12.set('fieldLabels', {'ID': 'inline label - always visible', 'S
 lyr_E03_TRABES_13.set('fieldLabels', {'ID_SISGO': 'no label', 'SUBTRAMO': 'no label', 'PK': 'no label', 'FECHA_EJEC': 'no label', 'ESTATUS': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'no label', 'EJE_Y': 'no label', });
 lyr_E03_DADOS_14.set('fieldLabels', {'ID': 'inline label - always visible', 'SUBTRAMO': 'inline label - always visible', 'PK': 'inline label - always visible', 'FECHA_EJEC': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', 'OBSERV': 'no label', 'EJE_X': 'inline label - always visible', 'EJE_Y': 'inline label - always visible', });
 lyr_CT_E03_15.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
-lyr_CT_E03_ZAP_CORR_16.set('fieldLabels', {'Layer': 'no label', 'PaperSpace': 'no label', 'SubClasses': 'no label', 'Linetype': 'no label', 'EntityHand': 'no label', 'Text': 'no label', });
+lyr_CT_E03_ZAP_CORR_16.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
 lyr_CT_E03_TRABES_17.set('fieldLabels', {'ESTATUS': 'inline label - always visible', });
 lyr_CT_E03_ZAPATAS_18.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
 lyr_CT_E03_DADOS_19.set('fieldLabels', {'Layer': 'inline label - always visible', 'ESTATUS': 'inline label - always visible', });
